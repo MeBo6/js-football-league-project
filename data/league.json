@@ -1,0 +1,668 @@
+{
+  "teams": [
+    {
+      "id": "real-madrid",
+      "name": "Real Madrid",
+      "short": "RMA",
+      "city": "Madrid",
+      "stadium": "Santiago Bernabéu",
+      "founded": 1902,
+      "color": "#253d79",
+      "tint": "#e5e9f9",
+      "alias": "რეალ მადრიდი"
+    },
+    {
+      "id": "barcelona",
+      "name": "FC Barcelona",
+      "short": "BAR",
+      "city": "Barcelona",
+      "stadium": "Estadi Olímpic Lluís Companys",
+      "founded": 1899,
+      "color": "#9c2353",
+      "tint": "#f8e0eb",
+      "alias": "ბარსელონა"
+    },
+    {
+      "id": "atletico",
+      "name": "Atlético Madrid",
+      "short": "ATM",
+      "city": "Madrid",
+      "stadium": "Metropolitano",
+      "founded": 1903,
+      "color": "#ba3445",
+      "tint": "#fbe4e8",
+      "alias": "ატლეტიკო მადრიდი"
+    },
+    {
+      "id": "athletic",
+      "name": "Athletic Club",
+      "short": "ATH",
+      "city": "Bilbao",
+      "stadium": "San Mamés",
+      "founded": 1898,
+      "color": "#9c202f",
+      "tint": "#fbe1e4",
+      "alias": "ბილბაო ატლეტიკი"
+    },
+    {
+      "id": "villarreal",
+      "name": "Villarreal CF",
+      "short": "VIL",
+      "city": "Villarreal",
+      "stadium": "Estadio de la Cerámica",
+      "founded": 1923,
+      "color": "#9c760d",
+      "tint": "#fff2b4",
+      "alias": "ვილიარეალი"
+    },
+    {
+      "id": "betis",
+      "name": "Real Betis",
+      "short": "BET",
+      "city": "Sevilla",
+      "stadium": "Benito Villamarín",
+      "founded": 1907,
+      "color": "#16714e",
+      "tint": "#def4e5",
+      "alias": "რეალ ბეტისი"
+    },
+    {
+      "id": "sociedad",
+      "name": "Real Sociedad",
+      "short": "RSO",
+      "city": "San Sebastián",
+      "stadium": "Reale Arena",
+      "founded": 1909,
+      "color": "#2863b4",
+      "tint": "#e4eeff",
+      "alias": "რეალ სოსიედადი"
+    },
+    {
+      "id": "sevilla",
+      "name": "Sevilla FC",
+      "short": "SEV",
+      "city": "Sevilla",
+      "stadium": "Ramón Sánchez Pizjuán",
+      "founded": 1890,
+      "color": "#ca374c",
+      "tint": "#fde3e7",
+      "alias": "სევილია"
+    }
+  ],
+  "players": [
+    {
+      "id": "real-madrid-1",
+      "name": "Thibaut Courtois",
+      "teamId": "real-madrid",
+      "position": "მეკარე",
+      "number": 1,
+      "age": 32
+    },
+    {
+      "id": "real-madrid-2",
+      "name": "Dani Carvajal",
+      "teamId": "real-madrid",
+      "position": "მცველი",
+      "number": 2,
+      "age": 32
+    },
+    {
+      "id": "real-madrid-3",
+      "name": "Jude Bellingham",
+      "teamId": "real-madrid",
+      "position": "ნახევარმცველი",
+      "number": 5,
+      "age": 21
+    },
+    {
+      "id": "real-madrid-4",
+      "name": "Vinícius Júnior",
+      "teamId": "real-madrid",
+      "position": "თავდამსხმელი",
+      "number": 7,
+      "age": 24
+    },
+    {
+      "id": "real-madrid-5",
+      "name": "Kylian Mbappé",
+      "teamId": "real-madrid",
+      "position": "თავდამსხმელი",
+      "number": 9,
+      "age": 25
+    },
+    {
+      "id": "barcelona-1",
+      "name": "Marc-André ter Stegen",
+      "teamId": "barcelona",
+      "position": "მეკარე",
+      "number": 1,
+      "age": 32
+    },
+    {
+      "id": "barcelona-2",
+      "name": "Jules Koundé",
+      "teamId": "barcelona",
+      "position": "მცველი",
+      "number": 23,
+      "age": 26
+    },
+    {
+      "id": "barcelona-3",
+      "name": "Pedri",
+      "teamId": "barcelona",
+      "position": "ნახევარმცველი",
+      "number": 8,
+      "age": 22
+    },
+    {
+      "id": "barcelona-4",
+      "name": "Robert Lewandowski",
+      "teamId": "barcelona",
+      "position": "თავდამსხმელი",
+      "number": 9,
+      "age": 36
+    },
+    {
+      "id": "barcelona-5",
+      "name": "Lamine Yamal",
+      "teamId": "barcelona",
+      "position": "თავდამსხმელი",
+      "number": 19,
+      "age": 17
+    },
+    {
+      "id": "atletico-1",
+      "name": "Jan Oblak",
+      "teamId": "atletico",
+      "position": "მეკარე",
+      "number": 13,
+      "age": 31
+    },
+    {
+      "id": "atletico-2",
+      "name": "José Giménez",
+      "teamId": "atletico",
+      "position": "მცველი",
+      "number": 2,
+      "age": 29
+    },
+    {
+      "id": "atletico-3",
+      "name": "Koke",
+      "teamId": "atletico",
+      "position": "ნახევარმცველი",
+      "number": 6,
+      "age": 32
+    },
+    {
+      "id": "atletico-4",
+      "name": "Antoine Griezmann",
+      "teamId": "atletico",
+      "position": "თავდამსხმელი",
+      "number": 7,
+      "age": 33
+    },
+    {
+      "id": "atletico-5",
+      "name": "Julián Álvarez",
+      "teamId": "atletico",
+      "position": "თავდამსხმელი",
+      "number": 19,
+      "age": 24
+    },
+    {
+      "id": "athletic-1",
+      "name": "Unai Simón",
+      "teamId": "athletic",
+      "position": "მეკარე",
+      "number": 1,
+      "age": 27
+    },
+    {
+      "id": "athletic-2",
+      "name": "Daniel Vivian",
+      "teamId": "athletic",
+      "position": "მცველი",
+      "number": 3,
+      "age": 25
+    },
+    {
+      "id": "athletic-3",
+      "name": "Aitor Paredes",
+      "teamId": "athletic",
+      "position": "მცველი",
+      "number": 4,
+      "age": 24
+    },
+    {
+      "id": "athletic-4",
+      "name": "Oihan Sancet",
+      "teamId": "athletic",
+      "position": "ნახევარმცველი",
+      "number": 8,
+      "age": 24
+    },
+    {
+      "id": "athletic-5",
+      "name": "Iñaki Williams",
+      "teamId": "athletic",
+      "position": "თავდამსხმელი",
+      "number": 9,
+      "age": 30
+    },
+    {
+      "id": "villarreal-1",
+      "name": "Luiz Júnior",
+      "teamId": "villarreal",
+      "position": "მეკარე",
+      "number": 1,
+      "age": 23
+    },
+    {
+      "id": "villarreal-2",
+      "name": "Logan Costa",
+      "teamId": "villarreal",
+      "position": "მცველი",
+      "number": 2,
+      "age": 23
+    },
+    {
+      "id": "villarreal-3",
+      "name": "Dani Parejo",
+      "teamId": "villarreal",
+      "position": "ნახევარმცველი",
+      "number": 10,
+      "age": 35
+    },
+    {
+      "id": "villarreal-4",
+      "name": "Álex Baena",
+      "teamId": "villarreal",
+      "position": "ნახევარმცველი",
+      "number": 16,
+      "age": 23
+    },
+    {
+      "id": "villarreal-5",
+      "name": "Gerard Moreno",
+      "teamId": "villarreal",
+      "position": "თავდამსხმელი",
+      "number": 7,
+      "age": 32
+    },
+    {
+      "id": "betis-1",
+      "name": "Adrián",
+      "teamId": "betis",
+      "position": "მეკარე",
+      "number": 13,
+      "age": 37
+    },
+    {
+      "id": "betis-2",
+      "name": "Héctor Bellerín",
+      "teamId": "betis",
+      "position": "მცველი",
+      "number": 2,
+      "age": 29
+    },
+    {
+      "id": "betis-3",
+      "name": "Marc Bartra",
+      "teamId": "betis",
+      "position": "მცველი",
+      "number": 5,
+      "age": 33
+    },
+    {
+      "id": "betis-4",
+      "name": "Isco",
+      "teamId": "betis",
+      "position": "ნახევარმცველი",
+      "number": 22,
+      "age": 32
+    },
+    {
+      "id": "betis-5",
+      "name": "Abde Ezzalzouli",
+      "teamId": "betis",
+      "position": "თავდამსხმელი",
+      "number": 10,
+      "age": 22
+    },
+    {
+      "id": "sociedad-1",
+      "name": "Álex Remiro",
+      "teamId": "sociedad",
+      "position": "მეკარე",
+      "number": 1,
+      "age": 29
+    },
+    {
+      "id": "sociedad-2",
+      "name": "Aihen Muñoz",
+      "teamId": "sociedad",
+      "position": "მცველი",
+      "number": 3,
+      "age": 27
+    },
+    {
+      "id": "sociedad-3",
+      "name": "Igor Zubeldia",
+      "teamId": "sociedad",
+      "position": "მცველი",
+      "number": 5,
+      "age": 27
+    },
+    {
+      "id": "sociedad-4",
+      "name": "Martín Zubimendi",
+      "teamId": "sociedad",
+      "position": "ნახევარმცველი",
+      "number": 4,
+      "age": 25
+    },
+    {
+      "id": "sociedad-5",
+      "name": "Ander Barrenetxea",
+      "teamId": "sociedad",
+      "position": "თავდამსხმელი",
+      "number": 7,
+      "age": 22
+    },
+    {
+      "id": "sevilla-1",
+      "name": "Álvaro Fernández",
+      "teamId": "sevilla",
+      "position": "მეკარე",
+      "number": 1,
+      "age": 26
+    },
+    {
+      "id": "sevilla-2",
+      "name": "Adrià Pedrosa",
+      "teamId": "sevilla",
+      "position": "მცველი",
+      "number": 3,
+      "age": 26
+    },
+    {
+      "id": "sevilla-3",
+      "name": "Kike Salas",
+      "teamId": "sevilla",
+      "position": "მცველი",
+      "number": 4,
+      "age": 22
+    },
+    {
+      "id": "sevilla-4",
+      "name": "Suso",
+      "teamId": "sevilla",
+      "position": "ნახევარმცველი",
+      "number": 10,
+      "age": 31
+    },
+    {
+      "id": "sevilla-5",
+      "name": "Isaac Romero",
+      "teamId": "sevilla",
+      "position": "თავდამსხმელი",
+      "number": 7,
+      "age": 24
+    }
+  ],
+  "matches": [
+    {
+      "id": "m01",
+      "round": 1,
+      "date": "2024-12-05",
+      "homeId": "villarreal",
+      "awayId": "sevilla",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "m02",
+      "round": 1,
+      "date": "2024-12-05",
+      "homeId": "athletic",
+      "awayId": "barcelona",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "m03",
+      "round": 1,
+      "date": "2024-12-06",
+      "homeId": "real-madrid",
+      "awayId": "betis",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "m04",
+      "round": 1,
+      "date": "2024-12-06",
+      "homeId": "sociedad",
+      "awayId": "atletico",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "m05",
+      "round": 2,
+      "date": "2024-12-12",
+      "homeId": "athletic",
+      "awayId": "villarreal",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "m06",
+      "round": 2,
+      "date": "2024-12-12",
+      "homeId": "sevilla",
+      "awayId": "betis",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "m07",
+      "round": 2,
+      "date": "2024-12-13",
+      "homeId": "sociedad",
+      "awayId": "barcelona",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "m08",
+      "round": 2,
+      "date": "2024-12-13",
+      "homeId": "real-madrid",
+      "awayId": "atletico",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "m09",
+      "round": 3,
+      "date": "2024-12-19",
+      "homeId": "villarreal",
+      "awayId": "betis",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "m10",
+      "round": 3,
+      "date": "2024-12-19",
+      "homeId": "sociedad",
+      "awayId": "athletic",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "m11",
+      "round": 3,
+      "date": "2024-12-20",
+      "homeId": "sevilla",
+      "awayId": "atletico",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "m12",
+      "round": 3,
+      "date": "2024-12-20",
+      "homeId": "real-madrid",
+      "awayId": "barcelona",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "m13",
+      "round": 4,
+      "date": "2024-12-26",
+      "homeId": "sociedad",
+      "awayId": "villarreal",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m14",
+      "round": 4,
+      "date": "2024-12-26",
+      "homeId": "betis",
+      "awayId": "atletico",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m15",
+      "round": 4,
+      "date": "2024-12-27",
+      "homeId": "real-madrid",
+      "awayId": "athletic",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m16",
+      "round": 4,
+      "date": "2024-12-27",
+      "homeId": "sevilla",
+      "awayId": "barcelona",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m17",
+      "round": 5,
+      "date": "2025-01-02",
+      "homeId": "villarreal",
+      "awayId": "atletico",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m18",
+      "round": 5,
+      "date": "2025-01-02",
+      "homeId": "real-madrid",
+      "awayId": "sociedad",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m19",
+      "round": 5,
+      "date": "2025-01-03",
+      "homeId": "betis",
+      "awayId": "barcelona",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m20",
+      "round": 5,
+      "date": "2025-01-03",
+      "homeId": "sevilla",
+      "awayId": "athletic",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m21",
+      "round": 6,
+      "date": "2025-01-09",
+      "homeId": "real-madrid",
+      "awayId": "villarreal",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m22",
+      "round": 6,
+      "date": "2025-01-09",
+      "homeId": "atletico",
+      "awayId": "barcelona",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m23",
+      "round": 6,
+      "date": "2025-01-10",
+      "homeId": "sevilla",
+      "awayId": "sociedad",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m24",
+      "round": 6,
+      "date": "2025-01-10",
+      "homeId": "betis",
+      "awayId": "athletic",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m25",
+      "round": 7,
+      "date": "2025-01-16",
+      "homeId": "villarreal",
+      "awayId": "barcelona",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m26",
+      "round": 7,
+      "date": "2025-01-16",
+      "homeId": "sevilla",
+      "awayId": "real-madrid",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m27",
+      "round": 7,
+      "date": "2025-01-17",
+      "homeId": "atletico",
+      "awayId": "athletic",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "m28",
+      "round": 7,
+      "date": "2025-01-17",
+      "homeId": "betis",
+      "awayId": "sociedad",
+      "homeScore": null,
+      "awayScore": null
+    }
+  ]
+}

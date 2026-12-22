@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#152a27">
+  <meta name="description" content="Pitchside — საფეხბურთო ჩემპიონატის ინტერაქტიული სიმულატორი">
+  <title>Pitchside — Football League</title>
+  <link rel="stylesheet" href="vendor/jquery-ui/jquery-ui.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Pitchside — მთავარი">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span><strong>PITCHSIDE<span class="brand-dot">.</span></strong><small>FOOTBALL LEAGUE</small></span>
+      </a>
+      <div class="season-label"><span class="season-dot"></span><div>სეზონი 2024/25<small>ესპანური ლიგის სიმულაცია</small></div></div>
+      <nav class="navigation" aria-label="მთავარი მენიუ">
+        <p class="nav-caption">ჩემპიონატი</p>
+        <a href="#overview" data-page="overview"><span class="nav-icon" aria-hidden="true">▦</span>მიმოხილვა</a>
+        <a href="#standings" data-page="standings"><span class="nav-icon" aria-hidden="true">▤</span>სატურნირო ცხრილი</a>
+        <a href="#matches" data-page="matches"><span class="nav-icon" aria-hidden="true">◷</span>მატჩები და ისტორია</a>
+        <a href="#teams" data-page="teams"><span class="nav-icon" aria-hidden="true">⬡</span>გუნდები</a>
+        <a href="#players" data-page="players"><span class="nav-icon" aria-hidden="true">♙</span>ფეხბურთელები</a>
+        <p class="nav-caption nav-caption-spaced">ანალიზი</p>
+        <a href="#compare" data-page="compare"><span class="nav-icon" aria-hidden="true">⇄</span>გუნდების შედარება</a>
+        <a href="#stats" data-page="stats"><span class="nav-icon" aria-hidden="true">▥</span>სტატისტიკა</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="local-dot"></span> მონაცემები ინახება ბრაუზერში</div>
+        <button id="reset-button" class="reset-button" type="button">↺ სეზონის განულება</button>
+        <div class="sidebar-credit">გიორგი მერაბიშვილი · JS პროექტი</div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left"><button class="menu-button" id="menu-button" type="button" aria-label="მენიუს გახსნა" aria-expanded="false">☰</button><div class="breadcrumb"><span>Pitchside</span><span class="crumb-separator">/</span><strong id="breadcrumb">მიმოხილვა</strong></div></div>
+        <button class="btn primary add-result" type="button"><span class="plus" aria-hidden="true">+</span> შედეგის დამატება</button>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="loading-state"><span class="spinner"></span><p>იტვირთება ჩემპიონატი...</p></div>
+      </main>
+      <footer class="page-footer"><span>Pitchside Football League · 2024/25</span><span>სასწავლო პროექტი · სიმულირებული შედეგები</span></footer>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="result-dialog" title="მატჩის შედეგი" class="dialog-content" hidden>
+    <form id="result-form" novalidate>
+      <p class="dialog-intro">აირჩიე მატჩი და შეიყვანე საბოლოო ანგარიში.</p>
+      <div class="form-field">
+        <label for="fixture-select">მატჩი</label>
+        <select id="fixture-select" name="fixture" required></select>
+        <span class="field-error" id="fixture-error"></span>
+      </div>
+      <div class="score-inputs">
+        <div class="form-field score-field"><label for="home-score" id="home-label">მასპინძელი</label><input type="number" id="home-score" min="0" max="30" step="1" required placeholder="0" inputmode="numeric" aria-describedby="home-error"><span class="field-error" id="home-error"></span></div>
+        <span class="score-colon">:</span>
+        <div class="form-field score-field"><label for="away-score" id="away-label">სტუმარი</label><input type="number" id="away-score" min="0" max="30" step="1" required placeholder="0" inputmode="numeric" aria-describedby="away-error"><span class="field-error" id="away-error"></span></div>
+      </div>
+      <div id="result-preview" class="result-preview" aria-live="polite">მოგება — 3 ქულა · ფრე — 1 ქულა</div>
+      <div class="dialog-actions"><button type="button" class="btn secondary close-result">გაუქმება</button><button class="btn primary" type="submit">შედეგის შენახვა</button></div>
+    </form>
+  </div>
+  <div id="team-dialog" title="გუნდის დეტალები" class="dialog-content" hidden></div>
+  <div id="reset-dialog" title="სეზონის განულება" class="dialog-content" hidden>
+    <p>შენი შეტანილი ცვლილებები წაიშლება და აღდგება საწყისი შედეგები. გსურს გაგრძელება?</p>
+    <div class="dialog-actions"><button class="btn secondary" id="cancel-reset" type="button">გაუქმება</button><button class="btn danger" id="confirm-reset" type="button">განულება</button></div>
+  </div>
+  <script src="vendor/jquery.min.js"></script>
+  <script src="vendor/jquery-ui/jquery-ui.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
